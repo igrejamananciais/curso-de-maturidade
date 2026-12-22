@@ -15,13 +15,13 @@ export const metadata: Metadata = {
       "Conheça a Palavra. Desenvolva sua vida no Espírito.",
     type: "website",
     locale: "pt_BR",
-    images: [{ url: "/og.jpg", width: 1200, height: 630, alt: "Curso de Maturidade no Espírito" }],
+    images: [{ url: "/og.png", width: 1700, height: 960, alt: "Curso de Maturidade no Espírito" }],
   },
   twitter: {
     card: "summary_large_image",
     title: "Curso de Maturidade no Espírito | Igreja Mananciais",
     description: "Conheça a Palavra. Desenvolva sua vida no Espírito.",
-    images: ["/og.jpg"],
+    images: ["/og.png"],
   },
   icons: {
     icon: "/images/logo-curso.png",
