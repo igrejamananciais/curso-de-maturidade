@@ -6,8 +6,8 @@ const studentArea = "https://maturidade.igrejamananciais.com.br/";
 const heroVideoParts = Array.from({ length: 14 }, (_, index) =>
   `/media/hero/part-${String(index).padStart(2, "0")}`,
 );
-const institutionalVideoParts = Array.from({ length: 16 }, (_, index) =>
-  `/media/institucional/part-${String(index).padStart(2, "0")}`,
+const institutionalVideoParts = Array.from({ length: 2 }, (_, index) =>
+  `/media/institucional-2027/part-${String(index).padStart(2, "0")}`,
 );
 
 const subjects = [
@@ -61,7 +61,7 @@ const faqs = [
   {
     question: "Trabalho em escala, embarcado ou viajo com frequência. Posso participar?",
     answer:
-      "Alunos com demandas recorrentes de trabalho que impossibilitem a participação em 70% das aulas devem escrever para coordenacaocme@igrejamananciais.com.br e solicitar participação em 50% das aulas. A exceção se aplica somente a casos recorrentes em que outra turma também seria impactada.",
+      "Alunos que possuem demandas recorrentes de trabalho que impossibilitem a participação em 70% das aulas deverão solicitar, pelo e-mail coordenacaocme@igrejamananciais.com.br, a autorização para participação mínima de 50%. Essa exceção é válida somente para casos recorrentes em que a participação em outra turma também seja comprometida.",
   },
   {
     question: "Qual o investimento para participar?",
@@ -195,7 +195,7 @@ function CountUp() {
     if (!node) return;
     const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     if (reduced) {
-      setValue(10000);
+      setValue(11000);
       return;
     }
     const observer = new IntersectionObserver(
@@ -204,7 +204,7 @@ function CountUp() {
         const started = performance.now();
         const tick = (now: number) => {
           const progress = Math.min((now - started) / 1500, 1);
-          setValue(Math.round(10000 * (1 - Math.pow(1 - progress, 4))));
+          setValue(Math.round(11000 * (1 - Math.pow(1 - progress, 4))));
           if (progress < 1) requestAnimationFrame(tick);
         };
         requestAnimationFrame(tick);
