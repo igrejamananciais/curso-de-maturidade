@@ -36,12 +36,12 @@ const faqs = [
   {
     question: "Qual a duração do CME?",
     answer:
-      "O curso tem duração média de 5 meses. As aulas ocorrem toda segunda-feira à noite, com o louvor iniciando às 19h40 e a aula às 20h. A turma do segundo semestre de 2026 está prevista para iniciar em agosto e terminar em dezembro.",
+      "O curso tem duração média de 5 meses. A turma do primeiro semestre de 2027 está prevista para iniciar em fevereiro e terminar em junho.",
   },
   {
     question: "Qual o formato do curso?",
     answer:
-      "O currículo conta com matérias presenciais e online. Todos os alunos recebem acesso à plataforma de ensino. As matérias presenciais também ficam disponíveis na plataforma para reposição de faltas ou revisão.",
+      "O curso é realizado na modalidade presencial, com um currículo que integra também disciplinas online. Todos os alunos têm acesso à plataforma de ensino, que disponibiliza tanto os conteúdos online quanto as gravações das aulas presenciais, para revisão ou reposição de faltas.",
   },
   {
     question: "Qual o horário e local das aulas presenciais?",
@@ -66,27 +66,22 @@ const faqs = [
   {
     question: "Qual o investimento para participar?",
     answer:
-      "Há uma inscrição de R$ 100,00, aplicada ao primeiro mês de aulas, e parcelas mensais de R$ 100,00 de março a junho.",
+      "Além da taxa de inscrição, o curso possui mensalidades no valor de R$ 100, com pagamentos de fevereiro a junho.",
   },
   {
     question: "O CME oferece desconto para famílias?",
     answer:
-      "Cônjuges, pais e filhos menores de idade que compartilham a mesma renda familiar e cursam juntos para obter o certificado podem indicar essa informação no formulário e pagar R$ 80,00 cada nas mensalidades de março a junho.",
+      "Cônjuges, pais e filhos menores de idade que compartilham a mesma renda familiar e realizam o curso juntos podem informar essa condição no formulário de inscrição e pagar mensalidades de R$ 80,00 por pessoa. O desconto é aplicado apenas às mensalidades, sem alteração no valor da inscrição.",
   },
   {
     question: "Como posso me inscrever?",
     answer:
-      "Acesse a área AGENDA do APP MNCS e selecione INSCRIÇÕES CME 2026.2, seguindo as instruções até a finalização do ticket. Faça a inscrição somente pelo seu próprio cadastro. Em caso de dificuldade, procure seu Facilitador de Rede.",
+      "Realize sua inscrição pelo link disponibilizado no grupo de WhatsApp da sua Rede, seguindo as orientações até a conclusão da emissão do ticket. A inscrição deve ser feita exclusivamente pelo seu próprio cadastro.",
   },
   {
     question: "Participei de outra turma. Devo me inscrever?",
     answer:
       "Se você completou todo o conteúdo em outra turma e recebeu o certificado, pode se inscrever para o Pacote Formados CME.",
-  },
-  {
-    question: "A inscrição aparece como esgotada. As vagas acabaram?",
-    answer:
-      "Só é possível realizar uma inscrição por cadastro. Depois da inscrição, o APP mostra “ESGOTADO” para aquele membro, mas as vagas permanecem disponíveis para outros membros ainda não inscritos.",
   },
   {
     question: "Ainda tenho uma dúvida. Como falar com a equipe?",
